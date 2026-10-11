@@ -6,17 +6,50 @@
       "colores": [],
       "img": "img/Descartables/Bolsa-PPP.webp",
       "presentaciones": [
-        { "detalle": "35X45CM X100", "precio": "$12350" },
-        { "detalle": "40X50CM X100", "precio": "$16650" },
-        { "detalle": "45X60CM X100", "precio": "$23570" },
-        { "detalle": "6X10CM X200", "precio": "$2725" },
-        { "detalle": "10X20CM X100", "precio": "$2440" },
-        { "detalle": "15X20CM X100", "precio": "$3145" },
-        { "detalle": "15X25CM X100", "precio": "$3650" },
-        { "detalle": "20X25CM X100", "precio": "$5060" },
-        { "detalle": "20X30CM X100", "precio": "$5085" },
-        { "detalle": "25X35CM X100", "precio": "$6925" },
-        { "detalle": "30X40CM X100", "precio": "$9580" }
+        {
+          "detalle": "35X45CM X100",
+          "precio": "$12350"
+        },
+        {
+          "detalle": "40X50CM X100",
+          "precio": "$16650"
+        },
+        {
+          "detalle": "45X60CM X100",
+          "precio": "$23570"
+        },
+        {
+          "detalle": "6X10CM X200",
+          "precio": "$2725"
+        },
+        {
+          "detalle": "10X20CM X100",
+          "precio": "$2440"
+        },
+        {
+          "detalle": "15X20CM X100",
+          "precio": "$3145"
+        },
+        {
+          "detalle": "15X25CM X100",
+          "precio": "$3650"
+        },
+        {
+          "detalle": "20X25CM X100",
+          "precio": "$5060"
+        },
+        {
+          "detalle": "20X30CM X100",
+          "precio": "$5085"
+        },
+        {
+          "detalle": "25X35CM X100",
+          "precio": "$6925"
+        },
+        {
+          "detalle": "30X40CM X100",
+          "precio": "$9580"
+        }
       ]
     },
     {
@@ -25,9 +58,18 @@
       "colores": [],
       "img": "img/Descartables/Pote-Bisagra.webp",
       "presentaciones": [
-        { "detalle": "250CC X100U", "precio": "$34165" },
-        { "detalle": "350CC X100U", "precio": "$34165" },
-        { "detalle": "500CC X100U", "precio": "$42980" }
+        {
+          "detalle": "250CC X100U",
+          "precio": "$34165"
+        },
+        {
+          "detalle": "350CC X100U",
+          "precio": "$34165"
+        },
+        {
+          "detalle": "500CC X100U",
+          "precio": "$42980"
+        }
       ]
     },
     {
@@ -36,9 +78,18 @@
       "colores": [],
       "img": "img/Descartables/Pote-PPP.webp",
       "presentaciones": [
-        { "detalle": "150CC X100U", "precio": "$15355" },
-        { "detalle": "250CC X100U", "precio": "$17300" },
-        { "detalle": "380CC X100U", "precio": "$26820" }
+        {
+          "detalle": "150CC X100U",
+          "precio": "$15355"
+        },
+        {
+          "detalle": "250CC X100U",
+          "precio": "$17300"
+        },
+        {
+          "detalle": "380CC X100U",
+          "precio": "$26820"
+        }
       ]
     },
     {
@@ -46,21 +97,36 @@
       "categoria": "destacables",
       "colores": [],
       "img": "img/Descartables/Tapa-Pote.webp",
-      "presentaciones": [{ "detalle": "150/250/380", "precio": "$10350" }]
+      "presentaciones": [
+        {
+          "detalle": "150/250/380",
+          "precio": "$15355"
+        }
+      ]
     },
     {
       "producto": "BOLSAS DOYPACK",
       "categoria": "destacables",
       "colores": [],
       "img": "img/Descartables/Bolsa-Doypack.webp",
-      "presentaciones": [{ "detalle": "120X182MM X 250ML", "precio": "$265" }]
+      "presentaciones": [
+        {
+          "detalle": "120X182MM X 250ML",
+          "precio": "$265"
+        }
+      ]
     },
     {
       "producto": "BANDEJA C/DIVISIONES",
       "categoria": "destacables",
       "colores": [],
       "img": "img/Descartables/Bandeja-divisora.webp",
-      "presentaciones": [{ "detalle": "N°26 X 1 UND", "precio": "$1650" }]
+      "presentaciones": [
+        {
+          "detalle": "N°26 X 1 UND",
+          "precio": "$1650"
+        }
+      ]
     },
     {
       "producto": "CINTA DE EMBALAR TRANSPARENTE",
@@ -68,10 +134,22 @@
       "colores": [],
       "img": "img/Descartables/Cinta-Embalar.webp",
       "presentaciones": [
-        { "detalle": "48MM X 90", "precio": "$3625" },
-        { "detalle": "24MM X 40", "precio": "$775" },
-        { "detalle": "48MM X 40", "precio": "$1710" },
-        { "detalle": "48MM X 80", "precio": "$2575" }
+        {
+          "detalle": "48MM X 90",
+          "precio": "$3625"
+        },
+        {
+          "detalle": "24MM X 40",
+          "precio": "$775"
+        },
+        {
+          "detalle": "48MM X 40",
+          "precio": "$1710"
+        },
+        {
+          "detalle": "48MM X 80",
+          "precio": "$2575"
+        }
       ]
     },
     {
@@ -80,24 +158,47 @@
       "colores": [],
       "img": "img/Descartables/Cinta-Papel.webp",
       "presentaciones": [
-        { "detalle": "12MM X 40M", "precio": "$1705" },
-        { "detalle": "36MM X 40M", "precio": "$4420" },
-        { "detalle": "48MM X 40M", "precio": "$5810" }
+        {
+          "detalle": "12MM X 40M",
+          "precio": "$1705"
+        },
+        {
+          "detalle": "36MM X 40M",
+          "precio": "$4420"
+        },
+        {
+          "detalle": "48MM X 40M",
+          "precio": "$5810"
+        }
       ]
     },
     {
       "producto": "PRECINTO PLASTICO NEGRO",
       "categoria": "destacables",
-      "colores": ["NEGRO"],
+      "colores": [
+        "NEGRO"
+      ],
       "img": "img/Descartables/Precinto-Platico.webp",
-      "presentaciones": [{ "detalle": "2.5MM X100U", "precio": "$1030" }]
+      "presentaciones": [
+        {
+          "detalle": "2.5MM X100U",
+          "precio": "$1030"
+        }
+      ]
     },
     {
       "producto": "FAJA CARTÓN GRIS",
       "categoria": "destacables",
-      "colores": ["GRIS"],
+      "colores": [
+        "GRIS"
+      ],
       "img": "img/Descartables/Faja-Carton.webp",
-      "presentaciones": [{ "detalle": "ENVASADA 60CM X KG", "precio": "$3660" }]
+      "presentaciones": [
+        {
+          "detalle": "ENVASADA 60CM X KG",
+          "precio": "$3660"
+        }
+      ]
     },
     {
       "producto": "LAPICES DE COLORES",
@@ -105,9 +206,18 @@
       "colores": [],
       "img": "img/Libreria/Lapices-Colores.webp",
       "presentaciones": [
-        { "detalle": "LARGOS X 12 UNID", "precio": "$2105" },
-        { "detalle": "CORTOS X 12 UNID", "precio": "$1405" },
-        { "detalle": "CORTOS X 6 UND", "precio": "$705" }
+        {
+          "detalle": "LARGOS X 12 UNID",
+          "precio": "$2105"
+        },
+        {
+          "detalle": "CORTOS X 12 UNID",
+          "precio": "$1405"
+        },
+        {
+          "detalle": "CORTOS X 6 UND",
+          "precio": "$705"
+        }
       ]
     },
     {
@@ -116,9 +226,18 @@
       "colores": [],
       "img": "img/Libreria/Marcadores-Fibras.webp",
       "presentaciones": [
-        { "detalle": "X 6", "precio": "$1220" },
-        { "detalle": "X 10", "precio": "$1870" },
-        { "detalle": "X 12", "precio": "$2280" }
+        {
+          "detalle": "X 6",
+          "precio": "$1220"
+        },
+        {
+          "detalle": "X 10",
+          "precio": "$1870"
+        },
+        {
+          "detalle": "X 12",
+          "precio": "$2280"
+        }
       ]
     },
     {
@@ -126,40 +245,68 @@
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Broche.webp",
-      "presentaciones": [{ "detalle": "1000UND X CAJA", "precio": "$855" }]
+      "presentaciones": [
+        {
+          "detalle": "1000UND X CAJA",
+          "precio": "$855"
+        }
+      ]
     },
     {
       "producto": "RESALTADOR TRANSLUCIDO",
       "categoria": "libreria",
-      "colores": ["AMARILLO", "NARANJA"],
+      "colores": [
+        "AMARILLO",
+        "NARANJA"
+      ],
       "img": "img/Libreria/Resaltador.webp",
-      "presentaciones": [{ "detalle": "X 10 UNID", "precio": "$7860" }]
+      "presentaciones": [
+        {
+          "detalle": "X 10 UNID",
+          "precio": "$7860"
+        }
+      ]
     },
     {
       "producto": "LAPICERA MAGICA",
       "categoria": "libreria",
-      "colores": ["AZUL"],
+      "colores": [
+        "AZUL"
+      ],
       "img": "img/Libreria/Lapicera-Magica.webp",
       "presentaciones": [
-        { "detalle": "TINTA BORRABLE X 10 UNID", "precio": "$16670" }
+        {
+          "detalle": "TINTA BORRABLE X 10 UNID",
+          "precio": "$16670"
+        }
       ]
     },
     {
       "producto": "BOLIGRAFO LAPICERA",
       "categoria": "libreria",
-      "colores": ["AZUL"],
+      "colores": [
+        "AZUL"
+      ],
       "img": "img/Libreria/Boligrafo-Lapicera.webp",
       "presentaciones": [
-        { "detalle": "TRANSPARENTE X 50 UNID", "precio": "$11770" }
+        {
+          "detalle": "TRANSPARENTE X 50 UNID",
+          "precio": "$11770"
+        }
       ]
     },
     {
       "producto": "MARCADOR FIBRON PERMANENTE",
       "categoria": "libreria",
-      "colores": ["NEGRO"],
+      "colores": [
+        "NEGRO"
+      ],
       "img": "img/Libreria/Marcador-Permanente.webp",
       "presentaciones": [
-        { "detalle": "PTA. REDONDA X 12 UNID", "precio": "$10135" }
+        {
+          "detalle": "PTA. REDONDA X 12 UNID",
+          "precio": "$10135"
+        }
       ]
     },
     {
@@ -167,28 +314,50 @@
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Regla-Rigida.webp",
-      "presentaciones": [{ "detalle": "30CM X UNID", "precio": "$420" }]
+      "presentaciones": [
+        {
+          "detalle": "30CM X UNID",
+          "precio": "$420"
+        }
+      ]
     },
     {
       "producto": "CORRECTOR LIQUIDO",
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Corrector-Liquido.webp",
-      "presentaciones": [{ "detalle": "7ML X 12 UNID", "precio": "$6050" }]
+      "presentaciones": [
+        {
+          "detalle": "7ML X 12 UNID",
+          "precio": "$6050"
+        }
+      ]
     },
     {
       "producto": "GOMA DE BORRAR",
       "categoria": "libreria",
-      "colores": ["BLANCO"],
+      "colores": [
+        "BLANCO"
+      ],
       "img": "img/Libreria/Goma-Borrar.webp",
-      "presentaciones": [{ "detalle": "BLANCA X 30UND", "precio": "$6465" }]
+      "presentaciones": [
+        {
+          "detalle": "BLANCA X 30UND",
+          "precio": "$6465"
+        }
+      ]
     },
     {
       "producto": "ABROCHADORA PINZA MINI",
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Abrochadora.webp",
-      "presentaciones": [{ "detalle": "26/6 (14CM) X UND", "precio": "$11375" }]
+      "presentaciones": [
+        {
+          "detalle": "26/6 (14CM) X UND",
+          "precio": "$11375"
+        }
+      ]
     },
     {
       "producto": "TRINCHETA METALICA",
@@ -196,36 +365,63 @@
       "colores": [],
       "img": "img/Libreria/Trincheta.webp",
       "presentaciones": [
-        { "detalle": "C/ GUIA METAL 18MM X UNID", "precio": "$10340" }
+        {
+          "detalle": "C/ GUIA METAL 18MM X UNID",
+          "precio": "$10340"
+        }
       ]
     },
     {
       "producto": "RESMA A4 PAMPA",
       "categoria": "libreria",
-      "colores": ["VERDE"],
+      "colores": [
+        "VERDE"
+      ],
       "img": "img/Libreria/Resma-A4.webp",
-      "presentaciones": [{ "detalle": "75GRS", "precio": "$12000" }]
+      "presentaciones": [
+        {
+          "detalle": "75GRS",
+          "precio": "$12000"
+        }
+      ]
     },
     {
       "producto": "ROLLO PAPEL TERMICO",
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Rollo-Papel-Termico.webp",
-      "presentaciones": [{ "detalle": "57MM X20M X10U", "precio": "$6920" }]
+      "presentaciones": [
+        {
+          "detalle": "57MM X20M X10U",
+          "precio": "$6920"
+        }
+      ]
     },
     {
       "producto": "RECIBO DUPLICADO",
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Recibo-Duplicado.webp",
-      "presentaciones": [{ "detalle": "X UNID", "precio": "$4725" }]
+      "presentaciones": [
+        {
+          "detalle": "X UNID",
+          "precio": "$4725"
+        }
+      ]
     },
     {
       "producto": "LAPICES NEGROS CON GOMA",
       "categoria": "libreria",
-      "colores": ["NEGRO"],
+      "colores": [
+        "NEGRO"
+      ],
       "img": "img/Libreria/Lapices-goma.webp",
-      "presentaciones": [{ "detalle": "X 12 UND", "precio": "$1715" }]
+      "presentaciones": [
+        {
+          "detalle": "X 12 UND",
+          "precio": "$1715"
+        }
+      ]
     },
     {
       "producto": "GLOBOS",
@@ -233,40 +429,73 @@
       "colores": [],
       "img": "img/Descartables/Globlo-Latex.webp",
       "presentaciones": [
-        { "detalle": "X 25 UNID Feliz Cumpleaños", "precio": "$4675" },
-        { "detalle": "X 25 UNID Fucsia Perlado", "precio": "$3475" }
+        {
+          "detalle": "X 25 UNID Feliz Cumpleaños",
+          "precio": "$4675"
+        },
+        {
+          "detalle": "X 25 UNID Fucsia Perlado",
+          "precio": "$3475"
+        }
       ]
     },
     {
       "producto": "BENGALA MAGICA",
       "categoria": "destacables",
-      "colores": ["PRINCESA"],
+      "colores": [
+        "PRINCESA"
+      ],
       "img": "img/Descartables/Bengala_Magica.webp",
-      "presentaciones": [{ "detalle": "X UNID", "precio": "$140" }]
+      "presentaciones": [
+        {
+          "detalle": "X UNID",
+          "precio": "$140"
+        }
+      ]
     },
     {
       "producto": "PAPEL CREPÉ",
       "categoria": "libreria",
-      "colores": ["ROJO", "NARANJA"],
+      "colores": [
+        "ROJO",
+        "NARANJA"
+      ],
       "img": "img/Libreria/Papel-Crepe.webp",
-      "presentaciones": [{ "detalle": "50 X 200 CM X UNID", "precio": "$730" }]
+      "presentaciones": [
+        {
+          "detalle": "50 X 200 CM X UNID",
+          "precio": "$730"
+        }
+      ]
     },
     {
       "producto": "CARTULINA",
       "categoria": "libreria",
-      "colores": ["AMARILLO", "ROJO"],
+      "colores": [
+        "AMARILLO",
+        "ROJO"
+      ],
       "img": "img/Libreria/Cartulina.webp",
       "presentaciones": [
-        { "detalle": "64 X 44.5 CM X HOJAS", "precio": "$540" }
+        {
+          "detalle": "64 X 44.5 CM X HOJAS",
+          "precio": "$540"
+        }
       ]
     },
     {
       "producto": "PAPEL AFICHE",
       "categoria": "libreria",
-      "colores": ["VERDE CLARO", "VIOLETA"],
+      "colores": [
+        "VERDE CLARO",
+        "VIOLETA"
+      ],
       "img": "img/Libreria/Papel-Afiche.webp",
       "presentaciones": [
-        { "detalle": "70 X 100 CM X HOJAS", "precio": "$1030" }
+        {
+          "detalle": "70 X 100 CM X HOJAS",
+          "precio": "$1030"
+        }
       ]
     },
     {
@@ -274,7 +503,12 @@
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Silicona-liquida.webp",
-      "presentaciones": [{ "detalle": "250 GRS X UNID", "precio": "$10135" }]
+      "presentaciones": [
+        {
+          "detalle": "250 GRS X UNID",
+          "precio": "$10135"
+        }
+      ]
     },
     {
       "producto": "PILA ALCALINA",
@@ -282,8 +516,14 @@
       "colores": [],
       "img": "img/Libreria/Pila-Alcalina.webp",
       "presentaciones": [
-        { "detalle": "AA TROQUELADA X 10 UND", "precio": "$9400" },
-        { "detalle": "AAA TROQUELADA X 10 UN", "precio": "$9700" }
+        {
+          "detalle": "AA TROQUELADA X 10 UND",
+          "precio": "$9400"
+        },
+        {
+          "detalle": "AAA TROQUELADA X 10 UN",
+          "precio": "$9700"
+        }
       ]
     },
     {
@@ -292,7 +532,10 @@
       "colores": [],
       "img": "img/Descartables/Escarbadiente.webp",
       "presentaciones": [
-        { "detalle": "A GRANEL X 1000 UNIDADES", "precio": "$2540" }
+        {
+          "detalle": "A GRANEL X 1000 UNIDADES",
+          "precio": "$2540"
+        }
       ]
     },
     {
@@ -300,14 +543,24 @@
       "categoria": "destacables",
       "colores": [],
       "img": "img/Descartables/Rollo-Aluminio.webp",
-      "presentaciones": [{ "detalle": "30CM X 5MT", "precio": "$2130" }]
+      "presentaciones": [
+        {
+          "detalle": "30CM X 5MT",
+          "precio": "$2130"
+        }
+      ]
     },
     {
       "producto": "GUANTES DE POLIETILENO",
       "categoria": "destacables",
       "colores": [],
       "img": "img/Descartables/Guantes-Polietileno.webp",
-      "presentaciones": [{ "detalle": "A.D X100U", "precio": "$1400" }]
+      "presentaciones": [
+        {
+          "detalle": "A.D X100U",
+          "precio": "$1400"
+        }
+      ]
     },
     {
       "producto": "AEROSOL AROMATIZANTE",
@@ -315,48 +568,88 @@
       "colores": [],
       "img": "img/Descartables/Aerosol.webp",
       "presentaciones": [
-        { "detalle": "270 ML TAPA TRANSP X UNID", "precio": "$5000" }
+        {
+          "detalle": "270 ML TAPA TRANSP X UNID",
+          "precio": "$5000"
+        }
       ]
     },
     {
       "producto": "ADORNO ESFERA NAVIDEÑA",
       "categoria": "destacables",
-      "colores": ["DORADO", "PLATEADO"],
+      "colores": [
+        "DORADO",
+        "PLATEADO"
+      ],
       "img": "img/Libreria/Esfera-Navideña.webp",
-      "presentaciones": [{ "detalle": "4CM X 6 UNID", "precio": "$1390" }]
+      "presentaciones": [
+        {
+          "detalle": "4CM X 6 UNID",
+          "precio": "$1390"
+        }
+      ]
     },
     {
       "producto": "GUIRNALDA LUCES MICROLED",
       "categoria": "destacables",
-      "colores": ["MULTICOLOR"],
+      "colores": [
+        "MULTICOLOR"
+      ],
       "img": "img/Libreria/Luces-Microled.webp",
-      "presentaciones": [{ "detalle": "30 LUCES 3 MTS", "precio": "$1015" }]
+      "presentaciones": [
+        {
+          "detalle": "30 LUCES 3 MTS",
+          "precio": "$1015"
+        }
+      ]
     },
     {
       "producto": "BOA GUIRNALDA ARBOL NAVIDAD",
       "categoria": "destacables",
-      "colores": ["VERDE", "BLANCO"],
+      "colores": [
+        "VERDE",
+        "BLANCO"
+      ],
       "img": "img/Libreria/Boa-Guirnalda.webp",
-      "presentaciones": [{ "detalle": "9 CM X UND", "precio": "$970" }]
+      "presentaciones": [
+        {
+          "detalle": "9 CM X UND",
+          "precio": "$970"
+        }
+      ]
     },
     {
       "producto": "PUNTAL ESTRELLA",
       "categoria": "destacables",
-      "colores": ["DORADO"],
+      "colores": [
+        "DORADO"
+      ],
       "img": "img/Libreria/Puntal-Estrella.webp",
-      "presentaciones": [{ "detalle": "15 CM", "precio": "$5085" }]
+      "presentaciones": [
+        {
+          "detalle": "15 CM",
+          "precio": "$5085"
+        }
+      ]
     },
     {
       "producto": "PAPEL FOTOGRAFICO A4 ADHESIVO",
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/papel-fotografico.webp",
-      "presentaciones": [{ "detalle": "X100 UNIDADES", "precio": "$38.670" }]
+      "presentaciones": [
+        {
+          "detalle": "X100 UNIDADES",
+          "precio": "$38.670"
+        }
+      ]
     },
     {
       "producto": "ROLLO ETIQUETAS MOTEX BLANCAS",
       "categoria": "libreria",
-      "colores": ["BLANCA"],
+      "colores": [
+        "BLANCA"
+      ],
       "img": "img/Libreria/Rollo-Etiquetas-Motex.webp",
       "presentaciones": [
         {

@@ -3,7 +3,11 @@
     {
       "producto": "Maní",
       "categoria": "snacks",
-      "sabores": ["Salado", "Sin Sal", "Crudo"],
+      "sabores": [
+        "Salado",
+        "Sin Sal",
+        "Crudo"
+      ],
       "presentaciones": [
         {
           "detalle": "170GR",
@@ -109,7 +113,10 @@
     {
       "producto": "Palito Saborizado",
       "categoria": "snacks",
-      "sabores": ["Pizza", "Jamon"],
+      "sabores": [
+        "Pizza",
+        "Jamon"
+      ],
       "presentaciones": [
         {
           "detalle": "170GR",
@@ -256,15 +263,15 @@
       "presentaciones": [
         {
           "detalle": "120GR",
-          "precio": "$ 3.440,00"
+          "precio": "$ 3.150,00"
         },
         {
           "detalle": "60GR",
-          "precio": "$ 2.320,00"
+          "precio": "$ 2.160,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 23.090,00"
+          "precio": "$ 20.500,00"
         }
       ]
     },
@@ -275,11 +282,11 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 4.030,00"
+          "precio": "$ 3.700,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 21.090,00"
+          "precio": "$ 18.700,00"
         }
       ]
     },
@@ -347,15 +354,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.470,00"
+          "precio": "$ 2.490,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.620,00"
+          "precio": "$ 2.650,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 8.970,00"
+          "precio": "$ 9.100,00"
         }
       ]
     },
@@ -385,15 +392,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.950,00"
+          "precio": "$ 2.980,00"
         },
         {
           "detalle": "Tira x 13 UND",
-          "precio": "$ 3.920,00"
+          "precio": "$ 3.960,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 12.110,00"
+          "precio": "$ 12.300,00"
         }
       ]
     },
@@ -404,15 +411,15 @@
       "presentaciones": [
         {
           "detalle": "70GR",
-          "precio": "$ 2.290,00"
+          "precio": "$ 2.000,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.970,00"
+          "precio": "$ 2.400,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 15.380,00"
+          "precio": "$ 11.000,00"
         }
       ]
     },
@@ -423,15 +430,15 @@
       "presentaciones": [
         {
           "detalle": "100GR",
-          "precio": "$ 2.880,00"
+          "precio": "$ 2.900,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 4.180,00"
+          "precio": "$ 4.240,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 16.990,00"
+          "precio": "$ 17.300,00"
         }
       ]
     },
@@ -453,15 +460,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.630,00"
+          "precio": "$ 2.650,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.800,00"
+          "precio": "$ 2.840,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 9.910,00"
+          "precio": "$ 10.080,00"
         }
       ]
     },
@@ -472,15 +479,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.500,00"
+          "precio": "$ 2.520,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.650,00"
+          "precio": "$ 2.680,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 9.100,00"
+          "precio": "$ 9.250,00"
         }
       ]
     },
@@ -491,15 +498,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.730,00"
+          "precio": "$ 2.750,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.940,00"
+          "precio": "$ 2.970,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 10.640,00"
+          "precio": "$ 10.800,00"
         }
       ]
     },
@@ -510,15 +517,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.730,00"
+          "precio": "$ 2.750,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.940,00"
+          "precio": "$ 2.970,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 10.640,00"
+          "precio": "$ 10.800,00"
         }
       ]
     },
@@ -529,15 +536,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.730,00"
+          "precio": "$ 2.750,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.940,00"
+          "precio": "$ 2.970,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 10.640,00"
+          "precio": "$ 10.800,00"
         }
       ]
     },
@@ -548,15 +555,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.730,00"
+          "precio": "$ 2.750,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.940,00"
+          "precio": "$ 2.970,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 10.640,00"
+          "precio": "$ 10.800,00"
         }
       ]
     },
@@ -567,7 +574,7 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.350,00"
+          "precio": "$ 2.370,00"
         },
         {
           "detalle": "En Tira",
@@ -575,7 +582,7 @@
         },
         {
           "detalle": "X KG",
-          "precio": "$ 8.080,00"
+          "precio": "$ 8.210,00"
         }
       ]
     },
@@ -586,15 +593,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.470,00"
+          "precio": "$ 2.490,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.600,00"
+          "precio": "$ 2.630,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 8.890,00"
+          "precio": "$ 9.010,00"
         }
       ]
     },
@@ -605,15 +612,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 3.320,00"
+          "precio": "$ 3.450,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 3.700,00"
+          "precio": "$ 3.870,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 14.480,00"
+          "precio": "$ 15.350,00"
         }
       ]
     },
@@ -624,7 +631,7 @@
       "presentaciones": [
         {
           "detalle": "25GR",
-          "precio": "$ 1.720,00"
+          "precio": "$ 1.730,00"
         },
         {
           "detalle": "En Tira",
@@ -643,15 +650,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.860,00"
+          "precio": "$ 2.890,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 3.110,00"
+          "precio": "$ 3.150,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 11.500,00"
+          "precio": "$ 11.670,00"
         }
       ]
     },
@@ -662,15 +669,15 @@
       "presentaciones": [
         {
           "detalle": "100GR",
-          "precio": "$ 1.860,00"
+          "precio": "$ 1.870,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 1.850,00"
+          "precio": "$ 1.860,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 6.760,00"
+          "precio": "$ 6.860,00"
         }
       ]
     },
@@ -681,11 +688,11 @@
       "presentaciones": [
         {
           "detalle": "50GR",
-          "precio": "$ 2.060,00"
+          "precio": "$ 2.100,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 3.110,00"
+          "precio": "$ 3.240,00"
         },
         {
           "detalle": "X KG",
@@ -700,15 +707,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.430,00"
+          "precio": "$ 2.450,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.550,00"
+          "precio": "$ 2.570,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 8.590,00"
+          "precio": "$ 8.740,00"
         }
       ]
     },
@@ -719,11 +726,11 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 3.140,00"
+          "precio": "$ 3.170,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 3.480,00"
+          "precio": "$ 3.510,00"
         },
         {
           "detalle": "X KG",
@@ -738,15 +745,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.440,00"
+          "precio": "$ 2.460,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.560,00"
+          "precio": "$ 2.580,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 8.680,00"
+          "precio": "$ 8.800,00"
         }
       ]
     },
@@ -757,15 +764,15 @@
       "presentaciones": [
         {
           "detalle": "150GR",
-          "precio": "$ 2.470,00"
+          "precio": "$ 2.500,00"
         },
         {
           "detalle": "En Tira",
-          "precio": "$ 2.610,00"
+          "precio": "$ 2.640,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 8.920,00"
+          "precio": "$ 9.070,00"
         }
       ]
     },
@@ -791,7 +798,10 @@
     {
       "producto": "Caldo de Verdura",
       "categoria": "condimentos",
-      "sabores": ["Con Sal", "Sin Sal"],
+      "sabores": [
+        "Con Sal",
+        "Sin Sal"
+      ],
       "presentaciones": [
         {
           "detalle": "x 6 UND",
@@ -846,7 +856,7 @@
       "presentaciones": [
         {
           "detalle": "X KG",
-          "precio": "$ 8.660,00"
+          "precio": "$ 9.150,00"
         }
       ]
     },
@@ -921,7 +931,12 @@
     {
       "producto": "Almohadita",
       "categoria": "cereales",
-      "sabores": ["Maní", "Limón", "Frutilla", "Chocolate"],
+      "sabores": [
+        "Maní",
+        "Limón",
+        "Frutilla",
+        "Chocolate"
+      ],
       "presentaciones": [
         {
           "detalle": "250GR",
@@ -1058,7 +1073,7 @@
       "categoria": "snacks",
       "ingredientes": [
         "Almendra",
-        "Nuez mariposa",
+        "Nuez",
         "Semilla de girasol",
         "Ciruela"
       ],
@@ -1074,7 +1089,7 @@
       "categoria": "snacks",
       "ingredientes": [
         "Almendra",
-        "Nuez mariposa",
+        "Nuez",
         "Castaña de caju",
         "Papaya",
         "Chía",
@@ -1090,7 +1105,12 @@
     {
       "producto": "Mix de Semillas",
       "categoria": "semillas",
-      "ingredientes": ["Lino", "Chía", "Girasol", "Sésamo"],
+      "ingredientes": [
+        "Lino",
+        "Chía",
+        "Girasol",
+        "Sésamo"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1105,7 +1125,12 @@
     {
       "producto": "Mix de Semillas Desayuno",
       "categoria": "semillas",
-      "ingredientes": ["Amaranto", "Lino", "Chía", "Sésamo Integral"],
+      "ingredientes": [
+        "Amaranto",
+        "Lino",
+        "Chía",
+        "Sésamo Integral"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1120,7 +1145,12 @@
     {
       "producto": "Mix de Semillas Integral Premium",
       "categoria": "semillas",
-      "ingredientes": ["Lino", "Sésamo Integral", "Amapola", "Zapallo"],
+      "ingredientes": [
+        "Lino",
+        "Sésamo Integral",
+        "Amapola",
+        "Zapallo"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1188,7 +1218,9 @@
     {
       "producto": "Psyllium Semilla",
       "categoria": "semillas",
-      "sabores": ["Zaragatona"],
+      "sabores": [
+        "Zaragatona"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1437,15 +1469,15 @@
       "presentaciones": [
         {
           "detalle": "Pote 50GR",
-          "precio": "$ 1.980,00"
+          "precio": "$ 2.100,00"
         },
         {
           "detalle": "Tira x 13 UND",
-          "precio": "$ 2.920,00"
+          "precio": "$ 3.000,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 14.690,00"
+          "precio": "$ 15.600,00"
         }
       ]
     },
@@ -1456,11 +1488,11 @@
       "presentaciones": [
         {
           "detalle": "50GR",
-          "precio": "$ 1.860,00"
+          "precio": "$ 1.880,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 12.180,00"
+          "precio": "$ 12.720,00"
         }
       ]
     },
@@ -1471,15 +1503,15 @@
       "presentaciones": [
         {
           "detalle": "40GR",
-          "precio": "$ 1.710,00"
+          "precio": "$ 1.730,00"
         },
         {
           "detalle": "Tira x 13 UND",
-          "precio": "$ 2.450,00"
+          "precio": "$ 2.520,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 11.380,00"
+          "precio": "$ 11.900,00"
         }
       ]
     },
@@ -1490,15 +1522,15 @@
       "presentaciones": [
         {
           "detalle": "60GR",
-          "precio": "$ 2.050,00"
+          "precio": "$ 2.080,00"
         },
         {
           "detalle": "Tira x 13 UND",
-          "precio": "$ 2.720,00"
+          "precio": "$ 2.790,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 13.200,00"
+          "precio": "$ 14.000,00"
         }
       ]
     },
@@ -1509,15 +1541,15 @@
       "presentaciones": [
         {
           "detalle": "50GR",
-          "precio": "$ 2.020,00"
+          "precio": "$ 2.040,00"
         },
         {
           "detalle": "Tira x 13 UND",
-          "precio": "$ 2.990,00"
+          "precio": "$ 3.030,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 15.480,00"
+          "precio": "$ 15.750,00"
         }
       ]
     },
@@ -1528,15 +1560,15 @@
       "presentaciones": [
         {
           "detalle": "Pote 50GR",
-          "precio": "$ 2.100,00"
+          "precio": "$ 2.170,00"
         },
         {
           "detalle": "Tira x 13 UND",
-          "precio": "$  3.200,00"
+          "precio": "$  3.380,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$  12.700,00"
+          "precio": "$  18.500,00"
         }
       ]
     },
@@ -1588,12 +1620,12 @@
           "precio": "$ 1.720,00"
         },
         {
-          "detalle": "X KG",
-          "precio": "$ 11.085,00"
-        },
-        {
           "detalle": "Tira x 13 UND",
           "precio": "$ 2.440,00"
+        },
+        {
+          "detalle": "X KG",
+          "precio": "$ 11.085,00"
         }
       ]
     },
@@ -1653,15 +1685,15 @@
       "presentaciones": [
         {
           "detalle": "50GR",
-          "precio": "$ 2.200,00"
+          "precio": "$ 2.250,00"
         },
         {
           "detalle": "Tira",
-          "precio": "$ 3.450,00"
+          "precio": "$ 3.570,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 19.020,00"
+          "precio": "$ 19.920,00"
         }
       ]
     },
@@ -1858,7 +1890,7 @@
       "presentaciones": [
         {
           "detalle": "50GR",
-          "precio": "$  2.150,00"
+          "precio": "$  2.180,00"
         },
         {
           "detalle": "Tira",
@@ -1866,7 +1898,7 @@
         },
         {
           "detalle": "X KG",
-          "precio": "$ 18.160,00"
+          "precio": "$ 18.720,00"
         }
       ]
     },
@@ -1972,11 +2004,11 @@
       "presentaciones": [
         {
           "detalle": "Pote 100GR",
-          "precio": "$ 3.150,00"
+          "precio": "$ 3.730,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 19.620,00"
+          "precio": "$ 25.360,00"
         }
       ]
     },
@@ -2006,15 +2038,15 @@
       "presentaciones": [
         {
           "detalle": "100GR",
-          "precio": "$ 3.910,00"
+          "precio": "$ 4.450,00"
         },
         {
           "detalle": "Tira x 13 UND",
-          "precio": "$ 6.150,00"
+          "precio": "$ 7.200,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 27.000,00"
+          "precio": "$ 32.340,00"
         }
       ]
     },
@@ -2044,11 +2076,11 @@
       "presentaciones": [
         {
           "detalle": "50GR",
-          "precio": "$ 1.820,00"
+          "precio": "$ 1.840,00"
         },
         {
           "detalle": "Tira",
-          "precio": "$ 2.460,00"
+          "precio": "$ 2.520,00"
         },
         {
           "detalle": "X KG",
@@ -2095,7 +2127,26 @@
       ]
     },
     {
-      "producto": "Té Negro y Té Rojo",
+      "producto": "Té Negro",
+      "categoria": "remedios materos/teres",
+      "sabores": [],
+      "presentaciones": [
+        {
+          "detalle": "75GR",
+          "precio": "$ 2.080,00"
+        },
+        {
+          "detalle": "Tira x 13 UND",
+          "precio": "$ 3.090,00"
+        },
+        {
+          "detalle": "X KG",
+          "precio": "$ 11.420,00"
+        }
+      ]
+    },
+    {
+      "producto": "Té Rojo",
       "categoria": "remedios materos/teres",
       "sabores": [],
       "presentaciones": [
@@ -2207,7 +2258,11 @@
     {
       "producto": "Mezcla Digestiva",
       "categoria": "remedios materos/teres",
-      "ingredientes": ["Burrito", "Poleo", "Manzanilla Flor"],
+      "ingredientes": [
+        "Burrito",
+        "Poleo",
+        "Manzanilla Flor"
+      ],
       "presentaciones": [
         {
           "detalle": "50GR",
@@ -2226,7 +2281,11 @@
     {
       "producto": "Mezcla Acidez",
       "categoria": "remedios materos/teres",
-      "ingredientes": ["Té Verde", "Congorosa", "Manzanilla Flor"],
+      "ingredientes": [
+        "Té Verde",
+        "Congorosa",
+        "Manzanilla Flor"
+      ],
       "presentaciones": [
         {
           "detalle": "50GR",
@@ -2427,11 +2486,11 @@
       "presentaciones": [
         {
           "detalle": "100GR",
-          "precio": "$ 3.680,00"
+          "precio": "$ 3.840,00"
         },
         {
           "detalle": "Tira",
-          "precio": "$ 5.730,00"
+          "precio": "$ 6.030,00"
         }
       ]
     },
@@ -2442,7 +2501,7 @@
       "presentaciones": [
         {
           "detalle": "50GR",
-          "precio": "$ 2.100,00"
+          "precio": "$ 2.180,00"
         }
       ]
     },
@@ -2487,7 +2546,12 @@
     {
       "producto": "Mix Matero",
       "categoria": "remedios materos/teres",
-      "ingredientes": ["Cedron", "Manzanilla Flor", "Boldo", "Anis en grano"],
+      "ingredientes": [
+        "Cedron",
+        "Manzanilla Flor",
+        "Boldo",
+        "Anis en grano"
+      ],
       "presentaciones": [
         {
           "detalle": "75GR",
@@ -2598,11 +2662,11 @@
       "presentaciones": [
         {
           "detalle": "500GR",
-          "precio": "$ 2.900,00"
+          "precio": "$ 3.000,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 5.000,00"
+          "precio": "$ 5.200,00"
         }
       ]
     },
@@ -2613,11 +2677,11 @@
       "presentaciones": [
         {
           "detalle": "500GR",
-          "precio": "$ 2.950,00"
+          "precio": "$ 2.980,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 5.100,00"
+          "precio": "$ 5.160,00"
         }
       ]
     },
@@ -2643,11 +2707,11 @@
       "presentaciones": [
         {
           "detalle": "400GR",
-          "precio": "$ 2.250,00"
+          "precio": "$ 2.270,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 4.380,00"
+          "precio": "$ 4.450,00"
         }
       ]
     },
@@ -2756,7 +2820,9 @@
     {
       "producto": "Harina de Almendra sin Piel",
       "categoria": "varios",
-      "sabores": ["100% Pura"],
+      "sabores": [
+        "100% Pura"
+      ],
       "presentaciones": [
         {
           "detalle": "17GR Doypack",
@@ -2801,7 +2867,11 @@
     {
       "producto": "Bocaditos",
       "categoria": "panificados",
-      "sabores": ["Comunes", "Hojaldre", "Con Queso"],
+      "sabores": [
+        "Comunes",
+        "Hojaldre",
+        "Con Queso"
+      ],
       "presentaciones": [
         {
           "detalle": "Bocadito Coquito",
@@ -2820,7 +2890,11 @@
     {
       "producto": "Grissines",
       "categoria": "panificados",
-      "sabores": ["Comunes", "Con Queso", "Salvado"],
+      "sabores": [
+        "Comunes",
+        "Con Queso",
+        "Salvado"
+      ],
       "presentaciones": [
         {
           "detalle": "Grissines Comunes",
@@ -2876,7 +2950,7 @@
       "presentaciones": [
         {
           "detalle": "250GR",
-          "precio": "$ 2.620,00"
+          "precio": "$ 3.250,00"
         }
       ]
     },
@@ -3033,11 +3107,11 @@
       "presentaciones": [
         {
           "detalle": "X KG",
-          "precio": "$ 4.750,00"
+          "precio": "$ 5.000,00"
         },
         {
           "detalle": "170GR",
-          "precio": "$ 2.630,00"
+          "precio": "$ 2.730,00"
         }
       ]
     },
@@ -3048,18 +3122,21 @@
       "presentaciones": [
         {
           "detalle": "100GR",
-          "precio": "$ 2.460,00"
+          "precio": "$ 2.530,00"
         },
         {
           "detalle": "X KG",
-          "precio": "$ 8.550,00"
+          "precio": "$ 9.000,00"
         }
       ]
     },
     {
       "producto": "Sal Marina",
       "categoria": "mercaderías varias",
-      "sabores": ["Fina", "Gruesa"],
+      "sabores": [
+        "Fina",
+        "Gruesa"
+      ],
       "presentaciones": [
         {
           "detalle": "500GR",
@@ -3094,18 +3171,22 @@
       "presentaciones": [
         {
           "detalle": "200GR",
-          "precio": "$ 2.580,00"
+          "precio": "$ 3.150,00"
         }
       ]
     },
     {
       "producto": "Galletitas Diabest",
       "categoria": "galletitas",
-      "sabores": ["Cacao y Avena", "Coco y Avena", "Limón y Avena"],
+      "sabores": [
+        "Cacao y Avena",
+        "Coco y Avena",
+        "Limón y Avena"
+      ],
       "presentaciones": [
         {
           "detalle": "200GR",
-          "precio": "$ 2.700,00"
+          "precio": "$ 2.8300,00"
         }
       ]
     },
