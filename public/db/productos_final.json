@@ -3,7 +3,11 @@
     {
       "producto": "Maní",
       "categoria": "snacks",
-      "sabores": ["Salado", "Sin Sal", "Crudo"],
+      "sabores": [
+        "Salado",
+        "Sin Sal",
+        "Crudo"
+      ],
       "presentaciones": [
         {
           "detalle": "170GR",
@@ -109,7 +113,10 @@
     {
       "producto": "Palito Saborizado",
       "categoria": "snacks",
-      "sabores": ["Pizza", "Jamon"],
+      "sabores": [
+        "Pizza",
+        "Jamon"
+      ],
       "presentaciones": [
         {
           "detalle": "170GR",
@@ -791,7 +798,10 @@
     {
       "producto": "Caldo de Verdura",
       "categoria": "condimentos",
-      "sabores": ["Con Sal", "Sin Sal"],
+      "sabores": [
+        "Con Sal",
+        "Sin Sal"
+      ],
       "presentaciones": [
         {
           "detalle": "x 6 UND",
@@ -921,7 +931,12 @@
     {
       "producto": "Almohadita",
       "categoria": "cereales",
-      "sabores": ["Maní", "Limón", "Frutilla", "Chocolate"],
+      "sabores": [
+        "Maní",
+        "Limón",
+        "Frutilla",
+        "Chocolate"
+      ],
       "presentaciones": [
         {
           "detalle": "250GR",
@@ -1058,7 +1073,7 @@
       "categoria": "snacks",
       "ingredientes": [
         "Almendra",
-        "Nuez mariposa",
+        "Nuez",
         "Semilla de girasol",
         "Ciruela"
       ],
@@ -1074,7 +1089,7 @@
       "categoria": "snacks",
       "ingredientes": [
         "Almendra",
-        "Nuez mariposa",
+        "Nuez",
         "Castaña de caju",
         "Papaya",
         "Chía",
@@ -1090,7 +1105,12 @@
     {
       "producto": "Mix de Semillas",
       "categoria": "semillas",
-      "ingredientes": ["Lino", "Chía", "Girasol", "Sésamo"],
+      "ingredientes": [
+        "Lino",
+        "Chía",
+        "Girasol",
+        "Sésamo"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1105,7 +1125,12 @@
     {
       "producto": "Mix de Semillas Desayuno",
       "categoria": "semillas",
-      "ingredientes": ["Amaranto", "Lino", "Chía", "Sésamo Integral"],
+      "ingredientes": [
+        "Amaranto",
+        "Lino",
+        "Chía",
+        "Sésamo Integral"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1120,7 +1145,12 @@
     {
       "producto": "Mix de Semillas Integral Premium",
       "categoria": "semillas",
-      "ingredientes": ["Lino", "Sésamo Integral", "Amapola", "Zapallo"],
+      "ingredientes": [
+        "Lino",
+        "Sésamo Integral",
+        "Amapola",
+        "Zapallo"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1188,7 +1218,9 @@
     {
       "producto": "Psyllium Semilla",
       "categoria": "semillas",
-      "sabores": ["Zaragatona"],
+      "sabores": [
+        "Zaragatona"
+      ],
       "presentaciones": [
         {
           "detalle": "150GR",
@@ -1588,12 +1620,12 @@
           "precio": "$ 1.830,00"
         },
         {
-          "detalle": "X KG",
-          "precio": "$ 11.650,00"
-        },
-        {
           "detalle": "Tira x 13 UND",
           "precio": "$ 2.440,00"
+        },
+        {
+          "detalle": "X KG",
+          "precio": "$ 11.650,00"
         }
       ]
     },
@@ -2095,7 +2127,26 @@
       ]
     },
     {
-      "producto": "Té Negro y Té Rojo",
+      "producto": "Té Negro",
+      "categoria": "remedios materos/teres",
+      "sabores": [],
+      "presentaciones": [
+        {
+          "detalle": "75GR",
+          "precio": "$ 2.120,00"
+        },
+        {
+          "detalle": "Tira x 13 UND",
+          "precio": "$ 3.190,00"
+        },
+        {
+          "detalle": "X KG",
+          "precio": "$ 11.900,00"
+        }
+      ]
+    },
+    {
+      "producto": "Té Rojo",
       "categoria": "remedios materos/teres",
       "sabores": [],
       "presentaciones": [
@@ -2207,7 +2258,11 @@
     {
       "producto": "Mezcla Digestiva",
       "categoria": "remedios materos/teres",
-      "ingredientes": ["Burrito", "Poleo", "Manzanilla Flor"],
+      "ingredientes": [
+        "Burrito",
+        "Poleo",
+        "Manzanilla Flor"
+      ],
       "presentaciones": [
         {
           "detalle": "50GR",
@@ -2226,7 +2281,11 @@
     {
       "producto": "Mezcla Acidez",
       "categoria": "remedios materos/teres",
-      "ingredientes": ["Té Verde", "Congorosa", "Manzanilla Flor"],
+      "ingredientes": [
+        "Té Verde",
+        "Congorosa",
+        "Manzanilla Flor"
+      ],
       "presentaciones": [
         {
           "detalle": "50GR",
@@ -2487,7 +2546,12 @@
     {
       "producto": "Mix Matero",
       "categoria": "remedios materos/teres",
-      "ingredientes": ["Cedron", "Manzanilla Flor", "Boldo", "Anis en grano"],
+      "ingredientes": [
+        "Cedron",
+        "Manzanilla Flor",
+        "Boldo",
+        "Anis en grano"
+      ],
       "presentaciones": [
         {
           "detalle": "75GR",
@@ -2756,7 +2820,9 @@
     {
       "producto": "Harina de Almendra sin Piel",
       "categoria": "varios",
-      "sabores": ["100% Pura"],
+      "sabores": [
+        "100% Pura"
+      ],
       "presentaciones": [
         {
           "detalle": "17GR Doypack",
@@ -2801,7 +2867,11 @@
     {
       "producto": "Bocaditos",
       "categoria": "panificados",
-      "sabores": ["Comunes", "Hojaldre", "Con Queso"],
+      "sabores": [
+        "Comunes",
+        "Hojaldre",
+        "Con Queso"
+      ],
       "presentaciones": [
         {
           "detalle": "Bocadito Coquito",
@@ -2820,7 +2890,11 @@
     {
       "producto": "Grissines",
       "categoria": "panificados",
-      "sabores": ["Comunes", "Con Queso", "Salvado"],
+      "sabores": [
+        "Comunes",
+        "Con Queso",
+        "Salvado"
+      ],
       "presentaciones": [
         {
           "detalle": "Grissines Comunes",
@@ -3059,7 +3133,10 @@
     {
       "producto": "Sal Marina",
       "categoria": "mercaderías varias",
-      "sabores": ["Fina", "Gruesa"],
+      "sabores": [
+        "Fina",
+        "Gruesa"
+      ],
       "presentaciones": [
         {
           "detalle": "500GR",
@@ -3101,7 +3178,11 @@
     {
       "producto": "Galletitas Diabest",
       "categoria": "galletitas",
-      "sabores": ["Cacao y Avena", "Coco y Avena", "Limón y Avena"],
+      "sabores": [
+        "Cacao y Avena",
+        "Coco y Avena",
+        "Limón y Avena"
+      ],
       "presentaciones": [
         {
           "detalle": "200GR",
