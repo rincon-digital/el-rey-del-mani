@@ -97,7 +97,7 @@
       "categoria": "destacables",
       "colores": ["GRIS"],
       "img": "img/Descartables/Faja-Carton.webp",
-      "presentaciones": [{ "detalle": "ENVASADA 60CM X KG", "precio": "$3660" }]
+      "presentaciones": [{ "detalle": "ENVASADA 60CM X KG", "precio": "$4900" }]
     },
     {
       "producto": "LAPICES DE COLORES",
@@ -105,9 +105,9 @@
       "colores": [],
       "img": "img/Libreria/Lapices-Colores.webp",
       "presentaciones": [
-        { "detalle": "LARGOS X 12 UNID", "precio": "$2105" },
-        { "detalle": "CORTOS X 12 UNID", "precio": "$1405" },
-        { "detalle": "CORTOS X 6 UND", "precio": "$705" }
+        { "detalle": "LARGOS X 12 UNID", "precio": "$2240" },
+        { "detalle": "CORTOS X 12 UNID", "precio": "$1500" },
+        { "detalle": "CORTOS X 6 UND", "precio": "$800" }
       ]
     },
     {
@@ -117,7 +117,7 @@
       "img": "img/Libreria/Marcadores-Fibras.webp",
       "presentaciones": [
         { "detalle": "X 6", "precio": "$1220" },
-        { "detalle": "X 10", "precio": "$1870" },
+        { "detalle": "X 10", "precio": "$1940" },
         { "detalle": "X 12", "precio": "$2280" }
       ]
     },
@@ -133,7 +133,7 @@
       "categoria": "libreria",
       "colores": ["AMARILLO", "NARANJA"],
       "img": "img/Libreria/Resaltador.webp",
-      "presentaciones": [{ "detalle": "X 10 UNID", "precio": "$7860" }]
+      "presentaciones": [{ "detalle": "X 10 UNID", "precio": "$8600" }]
     },
     {
       "producto": "LAPICERA MAGICA",
@@ -141,7 +141,7 @@
       "colores": ["AZUL"],
       "img": "img/Libreria/Lapicera-Magica.webp",
       "presentaciones": [
-        { "detalle": "TINTA BORRABLE X 10 UNID", "precio": "$16670" }
+        { "detalle": "TINTA BORRABLE X 10 UNID", "precio": "$18300" }
       ]
     },
     {
@@ -150,7 +150,7 @@
       "colores": ["AZUL"],
       "img": "img/Libreria/Boligrafo-Lapicera.webp",
       "presentaciones": [
-        { "detalle": "TRANSPARENTE X 50 UNID", "precio": "$11770" }
+        { "detalle": "TRANSPARENTE X 50 UNID", "precio": "$12800" }
       ]
     },
     {
@@ -159,7 +159,7 @@
       "colores": ["NEGRO"],
       "img": "img/Libreria/Marcador-Permanente.webp",
       "presentaciones": [
-        { "detalle": "PTA. REDONDA X 12 UNID", "precio": "$10135" }
+        { "detalle": "PTA. REDONDA X 12 UNID", "precio": "$11150" }
       ]
     },
     {
@@ -167,21 +167,21 @@
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Regla-Rigida.webp",
-      "presentaciones": [{ "detalle": "30CM X UNID", "precio": "$420" }]
+      "presentaciones": [{ "detalle": "30CM X UNID", "precio": "$450" }]
     },
     {
       "producto": "CORRECTOR LIQUIDO",
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Corrector-Liquido.webp",
-      "presentaciones": [{ "detalle": "7ML X 12 UNID", "precio": "$6050" }]
+      "presentaciones": [{ "detalle": "7ML X 12 UNID", "precio": "$6600" }]
     },
     {
       "producto": "GOMA DE BORRAR",
       "categoria": "libreria",
       "colores": ["BLANCO"],
       "img": "img/Libreria/Goma-Borrar.webp",
-      "presentaciones": [{ "detalle": "BLANCA X 30UND", "precio": "$6465" }]
+      "presentaciones": [{ "detalle": "BLANCA X 30UND", "precio": "$6930" }]
     },
     {
       "producto": "ABROCHADORA PINZA MINI",
@@ -196,7 +196,7 @@
       "colores": [],
       "img": "img/Libreria/Trincheta.webp",
       "presentaciones": [
-        { "detalle": "C/ GUIA METAL 18MM X UNID", "precio": "$10340" }
+        { "detalle": "C/ GUIA METAL 18MM X UNID", "precio": "$7850" }
       ]
     },
     {
@@ -204,7 +204,7 @@
       "categoria": "libreria",
       "colores": ["VERDE"],
       "img": "img/Libreria/Resma-A4.webp",
-      "presentaciones": [{ "detalle": "75GRS", "precio": "$12000" }]
+      "presentaciones": [{ "detalle": "75GRS", "precio": "$12350" }]
     },
     {
       "producto": "ROLLO PAPEL TERMICO",
@@ -225,7 +225,7 @@
       "categoria": "libreria",
       "colores": ["NEGRO"],
       "img": "img/Libreria/Lapices-goma.webp",
-      "presentaciones": [{ "detalle": "X 12 UND", "precio": "$1715" }]
+      "presentaciones": [{ "detalle": "X 12 UND", "precio": "$1830" }]
     },
     {
       "producto": "GLOBOS",
@@ -249,7 +249,7 @@
       "categoria": "libreria",
       "colores": ["ROJO", "NARANJA"],
       "img": "img/Libreria/Papel-Crepe.webp",
-      "presentaciones": [{ "detalle": "50 X 200 CM X UNID", "precio": "$670" }]
+      "presentaciones": [{ "detalle": "50 X 200 CM X UNID", "precio": "$730" }]
     },
     {
       "producto": "CARTULINA",
@@ -266,7 +266,7 @@
       "colores": ["VERDE CLARO", "VIOLETA"],
       "img": "img/Libreria/Papel-Afiche.webp",
       "presentaciones": [
-        { "detalle": "70 X 100 CM X HOJAS", "precio": "$1000" }
+        { "detalle": "70 X 100 CM X HOJAS", "precio": "$1030" }
       ]
     },
     {
@@ -274,7 +274,7 @@
       "categoria": "libreria",
       "colores": [],
       "img": "img/Libreria/Silicona-liquida.webp",
-      "presentaciones": [{ "detalle": "250 GRS X UNID", "precio": "$10135" }]
+      "presentaciones": [{ "detalle": "250 GRS X UNID", "precio": "$7000" }]
     },
     {
       "producto": "PILA ALCALINA",
@@ -282,7 +282,7 @@
       "colores": [],
       "img": "img/Libreria/Pila-Alcalina.webp",
       "presentaciones": [
-        { "detalle": "AA TROQUELADA X 10 UND", "precio": "$8285" },
+        { "detalle": "AA TROQUELADA X 10 UND", "precio": "$9400" },
         { "detalle": "AAA TROQUELADA X 10 UN", "precio": "$9700" }
       ]
     },
@@ -292,7 +292,7 @@
       "colores": [],
       "img": "img/Descartables/Escarbadiente.webp",
       "presentaciones": [
-        { "detalle": "A GRANEL X 1000 UNIDADES", "precio": "$2540" }
+        { "detalle": "A GRANEL X 1000 UNIDADES", "precio": "$2900" }
       ]
     },
     {
@@ -324,7 +324,7 @@
       "colores": [],
       "img": "img/Descartables/Aerosol.webp",
       "presentaciones": [
-        { "detalle": "270 ML TAPA TRANSP X UNID", "precio": "$5000" }
+        { "detalle": "270 ML TAPA TRANSP X UNID", "precio": "$5500" }
       ]
     },
     {
@@ -373,6 +373,13 @@
           "precio": "$5050"
         }
       ]
+    },
+    {
+      "producto": "ETIQUETADORA",
+      "categoria": "libreria",
+      "colores": [],
+      "img": "img/Libreria/Etiquetadora.webp",
+      "presentaciones": [{ "detalle": "X UNID", "precio": "$16800" }]
     }
   ]
 }
