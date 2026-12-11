@@ -1,6 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import productosMinoristaRaw from "@/public/db/productos_final.json";
+import productosMayoristaRaw from "@/public/db/bolsones.json";
+import tiendaInsumosRaw from "@/public/db/tienda-insumos.json";
 
 export interface ProductoPedido {
   id_carrito: string;
@@ -36,13 +39,71 @@ const leerPedido = (valor: string | null): PedidoGuardado | null => {
   }
 };
 
+interface ListaPrecios {
+  productos: {
+    producto: string;
+    presentaciones: { detalle: string; precio: string }[];
+  }[];
+}
+
+const parsePrecio = (precio: string) =>
+  parseFloat(
+    precio.replace("$", "").replace(/\./g, "").replace(",", ".").trim(),
+  ) || 0;
+
+const clavePrecio = (lista: string, producto: string, detalle: string) =>
+  `${lista}|${producto}|${detalle}`;
+
+// Precios vigentes según las listas actuales. El carrito guardado en el
+// navegador se recalcula con esto para no arrastrar precios viejos.
+const PRECIOS_ACTUALES = new Map<string, number>();
+(
+  [
+    ["MINORISTA", productosMinoristaRaw],
+    ["MAYORISTA", productosMayoristaRaw],
+    ["INSUMOS", tiendaInsumosRaw],
+  ] as [string, ListaPrecios][]
+).forEach(([lista, datos]) => {
+  datos.productos.forEach((p) =>
+    p.presentaciones.forEach((pres) =>
+      PRECIOS_ACTUALES.set(
+        clavePrecio(lista, p.producto, pres.detalle),
+        parsePrecio(pres.precio),
+      ),
+    ),
+  );
+});
+
+const listaDelProducto = (producto: ProductoPedido) => {
+  if (producto.origen === "INSUMOS") return "INSUMOS";
+  return (
+    producto.tipoVenta ??
+    (producto.id_carrito.startsWith("MAY-") ? "MAYORISTA" : "MINORISTA")
+  );
+};
+
+// Actualiza el precio de cada producto guardado y quita los que ya no se venden.
+const actualizarPrecios = (productos: ProductoPedido[]) =>
+  productos.flatMap((producto) => {
+    const precio = PRECIOS_ACTUALES.get(
+      clavePrecio(
+        listaDelProducto(producto),
+        producto.producto,
+        producto.presentacionSeleccionada,
+      ),
+    );
+    return precio === undefined ? [] : [{ ...producto, precioUnitario: precio }];
+  });
+
 const normalizarProductos = (productos: ProductoPedido[]) =>
-  productos.map((producto) => ({
-    ...producto,
-    origen:
-      producto.origen ??
-      (producto.colorSeleccionado !== undefined ? "INSUMOS" : "ALIMENTOS"),
-  })) as ProductoPedido[];
+  actualizarPrecios(
+    productos.map((producto) => ({
+      ...producto,
+      origen:
+        producto.origen ??
+        (producto.colorSeleccionado !== undefined ? "INSUMOS" : "ALIMENTOS"),
+    })) as ProductoPedido[],
+  );
 
 export function usePedidoPersistente() {
   const [carrito, setCarrito] = useState<ProductoPedido[]>([]);
